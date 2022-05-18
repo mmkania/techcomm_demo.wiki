@@ -1,5 +1,9 @@
 Welcome to the techcomm_demo wiki!
 
+#Table of Contents
+1. [My Topic Title](#New-header-1)
+2. [My Topic Subtitle](#New-header-2)
+
 # New header 1
 ## New header 2
 ### New header 3
