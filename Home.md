@@ -8,3 +8,4 @@ Welcome to the techcomm_demo wiki!
 
 --- | ---| ---
 
+![the-cat](https://github.com/mmkania/techcomm_demo/blob/main/kot.jpg)
