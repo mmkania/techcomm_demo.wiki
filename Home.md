@@ -8,9 +8,12 @@ Welcome to the techcomm_demo wiki!
 ## New header 2
 ### New header 3
 
-| col 1 | col 2 |col 3 |
-
+| column 1 | column 2 |column 3 |
 --- | ---| ---
+| col 1 | col 2 |col 3 |
+| col1 text | col2 text |col3 text |
+
+
 
 ![the-cat](https://github.com/mmkania/techcomm_demo/blob/main/kot.jpg)
 
