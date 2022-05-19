@@ -1,24 +1,31 @@
-Welcome to the techcomm_demo wiki!
+Welcome to my techcomm_demo wiki!
 
 # Table of Contents
-1. [My Topic Title](#New-header-1)
-2. [My Topic Subtitle](#New-header-2)
+1. [About me](#New-header-1)
+2. [My work experience](##New-header-2)
+3. [My certifications](##New-header-3)
 
-# New header 1
-## New header 2
-### New header 3
+# About me
+This is a sample paragraph about me.
+## My work experience
+This is a sample paragraph about my work experience.
+## My certifications
+The table below is showcasing my certifications.
+<div align="center">
 
-| column 1 | column 2 |column 3 |
+| Certification title | Issuing organization | Date of acquisition|
 --- | ---| ---
-| col 1 | col 2 |col 3 |
-| col1 text | col2 text |col3 text |
+| Cert 1 | University 1 | 2022 |
+| Cert 2 | University 2 | 2021 |
 
-
+</div>
+This is a sample picture of my certificate:
 
 ![the-cat](https://github.com/mmkania/techcomm_demo/blob/main/kot.jpg)
 
-[martamatyldakania@gmail.com](mailto:martamatyldakania@gmail.com)
+Please contact me using this email: [martamatyldakania@gmail.com](mailto:martamatyldakania@gmail.com)
 
+You can also listen to the soundtrack I composed for the game Witchcraft the Lotus Elixir:
 <div align="left">
       <a href="https://youtu.be/MbRfOI_-mDk">
          <img src="https://i.ytimg.com/vi/IRNzGBgbzCI/hqdefault.jpg" style="width:100%;">
