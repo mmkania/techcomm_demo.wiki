@@ -45,7 +45,10 @@ The table below is showcasing my certifications.
 
 ![the-cat](https://github.com/mmkania/techcomm_demo/blob/main/kot.jpg)
 
-<p>You can also listen to the soundtrack I composed for the game [Witchcraft the Lotus Elixir:](https://www.gamehouse.com/games/witchcraft-the-lotus-elixir)</p>
+
+You can also listen to the soundtrack I composed for the game [Witchcraft. The Lotus Elixir](https://www.gamehouse.com/games/witchcraft-the-lotus-elixir)
+
+
 
 <div align="left">`
       <a href="https://youtu.be/MbRfOI_-mDk">
