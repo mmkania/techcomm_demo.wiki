@@ -40,12 +40,12 @@ The table below is showcasing my certifications.
 | Cert 2 | University 2 | 2021 |
 
 </div>
-This is a sample picture of my certificate:
 
+<p>This is a sample picture of my certificate:</p>
 
 ![the-cat](https://github.com/mmkania/techcomm_demo/blob/main/kot.jpg)
 
-You can also listen to the soundtrack I composed for the game Witchcraft the Lotus Elixir:
+<p>You can also listen to the soundtrack I composed for the game Witchcraft the Lotus Elixir:</p>
 
 `<div align="left">`
       <a href="https://youtu.be/MbRfOI_-mDk">
