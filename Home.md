@@ -6,7 +6,9 @@ Welcome to my techcomm_demo wiki!
 3. [My certifications](##New-header-3)
 
 # About me
-This is a sample paragraph about me.
+This is a sample paragraph about me. In order to know something about me you need to read the text below.
+It can come in useful if you wan to work with me. 
+
 ## My education
 This is a sample paragraph covering my education.
 ## My certifications
