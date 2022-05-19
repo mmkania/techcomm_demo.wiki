@@ -42,9 +42,11 @@ The table below is showcasing my certifications.
 </div>
 This is a sample picture of my certificate:
 
+
 ![the-cat](https://github.com/mmkania/techcomm_demo/blob/main/kot.jpg)
 
 You can also listen to the soundtrack I composed for the game Witchcraft the Lotus Elixir:
+
 `<div align="left">`
       <a href="https://youtu.be/MbRfOI_-mDk">
          <img src="https://i.ytimg.com/vi/IRNzGBgbzCI/hqdefault.jpg" style="width:100%;">
