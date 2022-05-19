@@ -7,8 +7,8 @@ Welcome to my techcomm_demo wiki!
 
 # About me
 This is a sample paragraph about me.
-## My work experience
-This is a sample paragraph about my work experience.
+## My education
+This is a sample paragraph covering my education.
 ## My certifications
 The table below is showcasing my certifications.
 <div align="center">
