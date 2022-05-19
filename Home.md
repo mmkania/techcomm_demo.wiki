@@ -9,16 +9,16 @@ Welcome to my techcomm_demo wiki!
 <p>This is a sample paragraph about me. In order to get to know something about me, you need to read the text below.</p>
 
 <div align="center">
-           <p>It can come in useful if you want to work with me. It also shows that I can format text using Markdown in Github.</p>
+           <p>It can come in useful if you want to work with me. It also shows that **I can format text** using _Markdown_ in Github.</p>
 </div>
 
 <div align="right">
            <p>To start reviewing my application:</p>
 </div>
 
-* Open [my UpWork profile by clicking this text.](https://www.upwork.com/freelancers/~016795128ab3c97829?viewMode=1)
-* Compare it to [my Useme profile available here.](https://useme.com/en/roles/contractor/marta-mk,180685/)
-* And finally [add me to your LinkedIn contacts by following this link.](https://www.linkedin.com/in/martamatyldakania/)
+1. Open [my UpWork profile by clicking this text.](https://www.upwork.com/freelancers/~016795128ab3c97829?viewMode=1)
+2. Compare it to [my Useme profile available here.](https://useme.com/en/roles/contractor/marta-mk,180685/)
+3. And finally [add me to your LinkedIn contacts by following this link.](https://www.linkedin.com/in/martamatyldakania/)
 
 You are now ready to contact me directly using [this email.](mailto:martamatyldakania@gmail.com)
 
