@@ -18,11 +18,11 @@ Welcome to my techcomm_demo wiki!
 
 * Open [my UpWork profile by clicking this text.](https://www.upwork.com/freelancers/~016795128ab3c97829?viewMode=1)
 * Compare it to [my Useme profile available here.](https://useme.com/en/roles/contractor/marta-mk,180685/)
-* And finally [add me to LinkedIn contacts by following this link.](https://www.linkedin.com/in/martamatyldakania/)
+* And finally [add me to your LinkedIn contacts by following this link.](https://www.linkedin.com/in/martamatyldakania/)
 
 You are now ready to contact me directly using [this email.](mailto:martamatyldakania@gmail.com)
 
-For example, you can contact me if you need to prepare one or more of the following documents:
+For example, you can [write me](mailto:martamatyldakania@gmail.com) if you need to prepare one or more of the following documents:
 * Expert blog entries in the field of IT
 * Tutorials
 * Products and software reviews
