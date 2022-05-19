@@ -6,7 +6,7 @@ Welcome to my techcomm_demo wiki!
 3. [My certifications](##New-header-3)
 
 # About me
-<p>This is a sample paragraph about me. In order to get to know something about me you need to read the text below.</p>
+<p>This is a sample paragraph about me. In order to get to know something about me, you need to read the text below.</p>
 
 <div align="center">
            <p>It can come in useful if you want to work with me. It also shows that I can format text using Markdown in Github.</p>
