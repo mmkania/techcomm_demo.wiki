@@ -5,6 +5,7 @@ This document does not include the following:
 * CV
 * details of my education
 * a full list of my certificates.
+
 If you want to review my application, please follow the steps described in [section 1. of this document](#New-header-1)
 
 # Table of Contents
