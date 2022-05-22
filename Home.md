@@ -35,8 +35,11 @@ For example, you can [write me](mailto:martamatyldakania@gmail.com) if you need 
 * Technical texts and manuals
 
 ## My education
-This is a sample paragraph covering my education. I hold PhD in Philosophy, but I am not as scary as it sounds. 
+
+This is a sample paragraph covering my education. I hold PhD in Philosophy and specialize in philosophy of computer games. 
+
 ## My certifications
+
 The table below is showcasing my certifications.
 <div align="center">
 
