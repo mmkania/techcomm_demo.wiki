@@ -1,4 +1,11 @@
-Welcome to my techcomm_demo wiki!
+Welcome to my techcomm_demo wiki! 
+
+This document describes a couple of things about me in a format of Github Wiki page. 
+This document does not include the following:
+* CV
+* details of my work experience
+* a full list of my certificates.
+If you want to review my application, please follow the steps described in [section 1. of this document](#New-header-1)
 
 # Table of Contents
 1. [About me](#New-header-1)
@@ -6,7 +13,7 @@ Welcome to my techcomm_demo wiki!
 3. [My certifications](##New-header-3)
 
 # About me
-<p>This is a sample paragraph about me. In order to get to know something about me, you need to read the text below.</p>
+This is a sample paragraph about me. In order to get to know something about me, you need to read the text below.
 
   It can come in useful if you want to work with me. It also shows that **I can format text** using _Markdown_ in Github.
 
