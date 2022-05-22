@@ -1,4 +1,4 @@
-Welcome to my techcomm_demo wiki! 
+Welcome to my techcomm_demo wiki :seedling:! 
 
 This document describes a couple of things about me in a format of Github Wiki page. 
 This document does not include the following:
