@@ -3,14 +3,14 @@ Welcome to my techcomm_demo wiki!
 This document describes a couple of things about me in a format of Github Wiki page. 
 This document does not include the following:
 * CV
-* details of my work experience
+* details of my education
 * a full list of my certificates.
 If you want to review my application, please follow the steps described in [section 1. of this document](#New-header-1)
 
 # Table of Contents
-1. [About me](#New-header-1)
-2. [My work experience](##New-header-2)
-3. [My certifications](##New-header-3)
+1. [About me](#about-me)
+2. [My education](##my-education)
+3. [My certifications](##my-certifications)
 
 # About me
 This is a sample paragraph about me. In order to get to know something about me, you need to read the text below.
