@@ -10,10 +10,10 @@ If you want to review my application, please follow the steps described in [sect
 
 # Table of Contents
 1. [About me](#about-me)
-2. [My education](##my-education)
-3. [My certifications](##my-certifications)
+2. [My education](#my-education)
+3. [My certifications](#my-certifications)
 
-# About me
+## About me
 This is a sample paragraph about me. In order to get to know something about me, you need to read the text below.
 
   It can come in useful if you want to work with me. It also shows that **I can format text** using _Markdown_ in Github.
@@ -34,11 +34,11 @@ For example, you can [write me](mailto:martamatyldakania@gmail.com) if you need 
 * Products and software reviews
 * Technical texts and manuals
 
-## My education
+### My education
 
 This is a sample paragraph covering my education. I hold PhD in Philosophy and specialize in philosophy of computer games. 
 
-## My certifications
+### My certifications
 
 The table below is showcasing my certifications.
 <div align="center">
